@@ -1,0 +1,18 @@
+/webviewsdk/
+/webview2-*.zip
+/bin/
+/obj/
+/dist/
+*.exe
+*.pdb
+*.log
+
+# Local settings and login data
+settings.json
+settings.json.tmp
+DeepSeekWeb/
+DeskPulseMonitor/
+agy-tier.json
+agy-tier.json.tmp
+.env
+.env.*
